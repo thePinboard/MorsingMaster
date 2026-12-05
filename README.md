@@ -16,7 +16,11 @@
 </div>
 
 ---
-
+<p align="center">
+  <a href="https://github.com/thePinboard/MorsingMaster/tree/main/release">
+    <img src="https://img.shields.io/badge/DOWNLOAD-ANDROID_APK-198754?style=for-the-badge&logo=android&logoColor=white" alt="Download MorsingMaster APK" width="420">
+  </a>
+</p>
 ## 📡 About
 
 **MorsingMaster** is an Android app for learning, practicing and using **Morse code and digital telegraphy**. It combines a structured, Koch-method-based training course with a hand-key practice mode, a real-time microphone decoder and several ways to send Morse signals – all in a focused, dark interface that stays out of your way.
@@ -57,10 +61,14 @@ Whether you are a complete beginner, a ham radio enthusiast or just curious abou
 
 ## 📲 Download & installation
 
-1. [**Download MorsingMaster-1.0.0.apk**](release/MorsingMaster-1.0.0.apk) (click the link, then the **Download raw file** button) – or grab it from the [**Releases**](../../releases) page.
-2. Open the file on your Android device.
-3. If prompted, allow installation from this source (*Settings → Apps → Special access → Install unknown apps*).
-4. Launch **MorsingMaster** and start with your first characters.
+<p align="center">
+  <a href="https://github.com/thePinboard/MorsingMaster/tree/main/release">
+    <img src="https://img.shields.io/badge/DOWNLOAD-ANDROID_APK-198754?style=for-the-badge&logo=android&logoColor=white" alt="Download MorsingMaster APK" width="420">
+  </a>
+</p>
+1. Open the file on your Android device.
+2. If prompted, allow installation from this source (*Settings → Apps → Special access → Install unknown apps*).
+3. Launch **MorsingMaster** and start with your first characters.
 
 **Verify your download (optional)**
 
@@ -89,6 +97,11 @@ Get-FileHash .\MorsingMaster-1.0.0.apk -Algorithm SHA256
 All hardware features are optional – the app works without them.
 
 ---
+<p align="center">
+  <a href="https://github.com/thePinboard/MorsingMaster/tree/main/release">
+    <img src="https://img.shields.io/badge/DOWNLOAD-ANDROID_APK-198754?style=for-the-badge&logo=android&logoColor=white" alt="Download MorsingMaster APK" width="420">
+  </a>
+</p>
 
 ## 🔐 Permissions & privacy
 
