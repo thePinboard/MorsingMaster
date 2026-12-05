@@ -16,7 +16,11 @@
 </div>
 
 ---
-
+<p align="center">
+  <a href="https://github.com/thePinboard/MorsingMaster/tree/main/release">
+    <img src="https://img.shields.io/badge/DOWNLOAD-ANDROID_APK-198754?style=for-the-badge&logo=android&logoColor=white" alt="Download MorsingMaster APK" width="420">
+  </a>
+</p>
 ## 📡 About
 
 **MorsingMaster** is an Android app for learning, practicing and using **Morse code and digital telegraphy**. It combines a structured, Koch-method-based training course with a hand-key practice mode, a real-time microphone decoder and several ways to send Morse signals – all in a focused, dark interface that stays out of your way.
@@ -89,6 +93,11 @@ Get-FileHash .\MorsingMaster-1.0.0.apk -Algorithm SHA256
 All hardware features are optional – the app works without them.
 
 ---
+<p align="center">
+  <a href="https://github.com/thePinboard/MorsingMaster/tree/main/release">
+    <img src="https://img.shields.io/badge/DOWNLOAD-ANDROID_APK-198754?style=for-the-badge&logo=android&logoColor=white" alt="Download MorsingMaster APK" width="420">
+  </a>
+</p>
 
 ## 🔐 Permissions & privacy
 
