@@ -61,14 +61,14 @@ Whether you are a complete beginner, a ham radio enthusiast or just curious abou
 
 ## 📲 Download & installation
 
-1. <p align="center">
+<p align="center">
   <a href="https://github.com/thePinboard/MorsingMaster/tree/main/release">
     <img src="https://img.shields.io/badge/DOWNLOAD-ANDROID_APK-198754?style=for-the-badge&logo=android&logoColor=white" alt="Download MorsingMaster APK" width="420">
   </a>
 </p>
-2. Open the file on your Android device.
-3. If prompted, allow installation from this source (*Settings → Apps → Special access → Install unknown apps*).
-4. Launch **MorsingMaster** and start with your first characters.
+1. Open the file on your Android device.
+2. If prompted, allow installation from this source (*Settings → Apps → Special access → Install unknown apps*).
+3. Launch **MorsingMaster** and start with your first characters.
 
 **Verify your download (optional)**
 
